@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แซ่บลำตำนัว</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: "TH Sarabun New", sans-serif;
+      background-color: #003300;
+      color: white;
+    }
+
+    .background-blur {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-image: url('http://www.huexonline.com/uploads/medias/image/009_SukhothaiKingdom/05_KamphaengPhet/93_ChangRaobTemple/ChangRaob_03.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: blur(5px);
+      opacity: 0.6;
+      z-index: -1;
+      transform: scale(1.05);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 60px auto;
+      background-color: rgba(0, 51, 0, 0.7);
+      border-radius: 15px;
+      padding: 30px;
+    }
+
+    .top-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .info {
+      flex: 1 1 55%;
+    }
+
+    .info h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .info p {
+      font-size: 20px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .info .phone {
+      font-weight: bold;
+      font-size: 20px;
+      color: #aaffaa;
+      margin-top: 10px;
+    }
+
+    .image {
+      flex: 1 1 40%;
+    }
+
+    .image img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 15px #004400;
+    }
+
+    a.button {
+      display: inline-block;
+      margin: 30px 30px 0 30px;
+      padding: 12px 30px;
+      background-color: #007700;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 20px;
+      box-shadow: 0 0 10px #004400;
+      transition: background-color 0.3s;
+    }
+
+    a.button:hover {
+      background-color: #005500;
+    }
+
+    .credit {
+      text-align: center;
+      font-size: 16px;
+      color: #cccccc;
+      margin: 40px 20px 20px;
+    }
+
+    .credit a {
+      color: #aaffaa;
+      text-decoration: none;
+    }
+
+    .credit a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .info h1 {
+        font-size: 28px;
+      }
+
+      .info p, .info .phone {
+        font-size: 18px;
+      }
+
+      a.button {
+        font-size: 18px;
+        padding: 10px 20px;
+      }
+
+      .credit {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="background-blur"></div>
+
+  <div class="container">
+    <div class="top-section">
+      <div class="info">
+        <h1>แซ่บลำตำนัว  </h1>
+        <p>
+         คแซ่บลำตำนัว
+ที่ตั้ง	อำเภอไทรงาม จังหวัดกำแพงเพชร
+อาหาร	อีสานรสจัด อาหารตามสั่ง
+เมนูเด่น	ลาบทอด, ผัดกะเพราห่อไข่
+ราคา	ต่ำกว่า 100 บาทต่อหัว
+        </p>
+         </div>
+        <div class="image">
+        <img src="https://img.wongnai.com/p/1920x0/2021/02/12/c0b01f935b2e4680bcc8b1d070db0ce1.jpg" alt="แซ่บลำตำนัว">
+        
+        <!-- 🔽 Google Maps Button -->
+        <a href="https://maps.app.goo.gl/Pow1wopfYgcEGB138" 
+           target="_blank" 
+           rel="noopener"
+           class="button" 
+           style="margin: 20px auto 0; display: block; text-align: center; max-width: 280px;">
+           เปิดใน Google Maps
+        </a>
+        <!-- 🔼 End Google Maps Button -->
+      </div>
+    </div>
+  </div>
+
+  <a href="sai-ngam.html" class="button">← กลับหน้าอำเภอไทรงาม</a>
+
+  <div class="credit">
+    แหล่งที่มาของข้อมูล: 
+    <a href="https://www.wongnai.com/r/767468Rq" target="_blank" rel="noopener">Wongnai</a>
+  </div>
+
+</body>
+</html>

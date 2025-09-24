@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>อำเภอคลองขลุง</title>
+  <style>
+    body, html {
+      margin: 0; padding: 0; height: 100%;
+      font-family: "TH Sarabun New", sans-serif;
+      background-color: #003300;
+      color: white;
+    }
+    .background-blur {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background-image: url('http://www.huexonline.com/uploads/medias/image/009_SukhothaiKingdom/05_KamphaengPhet/93_ChangRaobTemple/ChangRaob_03.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: blur(5px);
+      opacity: 0.6;
+      z-index: -1;
+      transform: scale(1.05);
+    }
+    .container {
+      max-width: 900px;
+      margin: 80px auto;
+      background-color: rgba(0, 51, 0, 0.7);
+      padding: 30px;
+      border-radius: 15px;
+    }
+    .top-section {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .history {
+      flex: 1 1 45%;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+    .district-img {
+      flex: 1 1 50%;
+    }
+    .district-img img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 15px #004400;
+    }
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #aaffaa;
+      padding-bottom: 8px;
+    }
+    /* แก้เป็น grid 4 คอลัมน์ ไม่เลื่อน */
+    .shop-list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .shop {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      text-align: center;
+      padding: 15px;
+      box-shadow: 0 0 10px #00cc00;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .shop:hover {
+      background-color: rgba(170, 255, 170, 0.2);
+    }
+    .shop img {
+      width: 100%;
+      max-height: 130px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+    .shop a {
+      display: block;
+      color: #aaffaa;
+      font-size: 18px;
+      text-decoration: none;
+    }
+    .shop a:hover {
+      text-decoration: underline;
+    }
+    a.button {
+      display: block;
+      width: max-content;
+      margin: 40px auto 0 auto;
+      padding: 12px 30px;
+      background-color: #007700;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 22px;
+      box-shadow: 0 0 10px #004400;
+      transition: background-color 0.3s;
+      text-align: center;
+    }
+    a.button:hover {
+      background-color: #005500;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="background-blur"></div>
+
+  <div class="container">
+    <h1>อำเภอคลองขลุง</h1>
+    <div class="top-section">
+      <div class="history">
+        <p>
+          คลองขลุง เป็นอำเภอหนึ่งของจังหวัดกำแพงเพชร อดีตเป็นอำเภอที่เคยมีอาณาเขตพื้นที่ขนาดใหญ่มาก
+          ซึ่งพื้นที่อำเภอคลองขลุงเดิมครอบคลุมพื้นที่อำเภอขาณุวรลักษบุรี อำเภอทรายทองวัฒนา
+          อำเภอบึงสามัคคี และอำเภอปางศิลาทองทั้งหมด
+          ซึ่งแยกการปกครองออกเรื่อยมา เดิมชื่อ "อำเภอขาณุ" ต่อมาในปี พ.ศ. 2482 ก็ได้เปลี่ยนชื่อเป็น "อำเภอคลองขลุง"
+        </p>
+      </div>
+      <div class="district-img">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Amphoe_6205.svg/500px-Amphoe_6205.svg.png" alt="ภาพอำเภอคลองขลุง" />
+      </div>
+    </div>
+
+    <h2>ร้านค้าแนะนำ</h2>
+    <div class="shop-list">
+      <div class="shop">
+        <a href="kh1.html">
+          <img src="https://files.thailandtourismdirectory.go.th/assets/upload/2018/11/23/201811239b35dd1fd8fb2e8ba4a972122aca50b4093615.jpg" alt="ร้านอาหารและของฝากโรงงานวุ้นเส้นคลองขลุง" />
+          ร้านอาหารและของฝากโรงงานวุ้นเส้นคลองขลุง
+        </a>
+      </div>
+      <div class="shop">
+        <a href="kh2.html">
+          <img src="https://img.wongnai.com/p/1920x0/2017/05/21/df335eb3bd094f19959d0119d8c34c5e.jpg" alt="เอี่ยมจิตร ขนมไทย" />
+          เอี่ยมจิตร ขนมไทย
+        </a>
+      </div>
+      <div class="shop">
+        <a href="kh3.html">
+          <img src="https://img.wongnai.com/p/1920x0/2018/09/13/c911afb2f5264247966459ceee85e769.jpg" alt="มาลีริมน้ำ" />
+          มาลีริมน้ำ
+        </a>
+      </div>
+      <div class="shop">
+        <a href="kh4.html">
+          <img src="https://scontent.fbkk14-1.fna.fbcdn.net/v/t39.30808-6/463915813_122121355274485103_8624254865017606445_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=sJtTgxtaZI4Q7kNvwEXVbS7&_nc_oc=Adk8dZtfWbZ6WJ-VcUiBOhrhjNRabEKp5PUfStB3_o_PaSTRnLAgfS2N6JBEMRP7x0E&_nc_zt=23&_nc_ht=scontent.fbkk14-1.fna&_nc_gid=sBevEp12xbkj88tXTGf-cw&oh=00_AfbFpPeXqmSRWNrGo5_It0imLQ-UewQSiwuKg3hUKfjt5A&oe=68C7EEC9" alt="ร้านบ้านคุณยาย " />
+          ออยทาร์ต หมูกระทะ กล่องสุ่ม 
+        </a>
+      </div>
+    </div>
+
+    <a href="home.html" class="button">← กลับหน้าหลัก</a>
+  </div>
+
+</body>
+</html>

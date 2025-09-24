@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>อำเภอบึงสามัคคี</title>
+  <style>
+    body, html {
+      margin: 0; padding: 0; height: 100%;
+      font-family: "TH Sarabun New", sans-serif;
+      background-color: #003300;
+      color: white;
+    }
+    .background-blur {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background-image: url('http://www.huexonline.com/uploads/medias/image/009_SukhothaiKingdom/05_KamphaengPhet/93_ChangRaobTemple/ChangRaob_03.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: blur(5px);
+      opacity: 0.6;
+      z-index: -1;
+      transform: scale(1.05);
+    }
+    .container {
+      max-width: 900px;
+      margin: 80px auto;
+      background-color: rgba(0, 51, 0, 0.7);
+      padding: 30px;
+      border-radius: 15px;
+    }
+    .top-section {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .history {
+      flex: 1 1 45%;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+    .district-img {
+      flex: 1 1 50%;
+    }
+    .district-img img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 15px #004400;
+    }
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #aaffaa;
+      padding-bottom: 8px;
+    }
+    /* แก้เป็น grid 4 คอลัมน์ ไม่เลื่อน */
+    .shop-list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .shop {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      text-align: center;
+      padding: 15px;
+      box-shadow: 0 0 10px #00cc00;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .shop:hover {
+      background-color: rgba(170, 255, 170, 0.2);
+    }
+    .shop img {
+      width: 100%;
+      max-height: 130px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+    .shop a {
+      display: block;
+      color: #aaffaa;
+      font-size: 18px;
+      text-decoration: none;
+    }
+    .shop a:hover {
+      text-decoration: underline;
+    }
+    a.button {
+      display: block;
+      width: max-content;
+      margin: 40px auto 0 auto;
+      padding: 12px 30px;
+      background-color: #007700;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 22px;
+      box-shadow: 0 0 10px #004400;
+      transition: background-color 0.3s;
+      text-align: center;
+    }
+    a.button:hover {
+      background-color: #005500;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="background-blur"></div>
+
+  <div class="container">
+    <h1>อำเภอบึงสามัคคี</h1>
+    <div class="top-section">
+      <div class="history">
+        <p>
+        บึงสามัคคี เป็นอำเภอหนึ่งของจังหวัดกำแพงเพชร เดิมเป็นเขตท้องที่ของอำเภอคลองขลุงทั้งหมด ก่อนที่จะย้ายมาขึ้นกับกิ่งอำเภอขาณุวรลักษบุรีในปี พ.ศ. 2450 และขึ้นกับอำเภอขาณุวรลักษบุรีในปี พ.ศ. 2491 ก่อนที่จะขอจัดตั้งเป็นกิ่งอำเภอโดยการปกครองบางส่วนออกจากอำเภอขาณุวรลักษบุรี และยกฐานะเป็นอำเภอในวันที่ 8 กันยายน 2550
+        </p>
+      </div>
+      <div class="district-img">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Amphoe_6210.svg/500px-Amphoe_6210.svg.png" />
+      </div>
+    </div>
+
+    <h2>ร้านค้าแนะนำ</h2>
+    <div class="shop-list">
+      <div class="shop">
+        <a href="SK1.html">
+          <img src="https://img.restaurantguru.com/r4e7-photo-%E0%B8%AD%E0%B8%B8%E0%B9%8A-%E0%B8%99%E0%B8%B1%E0%B8%97-%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%AA%E0%B8%94-2022-09.jpg " />
+        อุ๊ นัท ทะเลสด
+
+        </a>
+      </div>
+      <div class="shop">
+        <a href="SK2.html">
+          <img src="https://scontent.fphs1-1.fna.fbcdn.net/v/t1.6435-9/71786634_133885544659373_4982953746091737088_n.jpg?_nc_cat=108&cb=99be929b-7bdcbe47&ccb=1-7&_nc_sid=833d8c&_nc_ohc=BQWO-HBl0qMQ7kNvwH4QgDf&_nc_oc=AdlvaRcOcgmGNpxJXHTYxDS2IXFCGmWuk_VpVI4p_ZACfawzLNwba1PM_wEqGoASFMA&_nc_zt=23&_nc_ht=scontent.fphs1-1.fna&_nc_gid=HNfX5nv92Zmx2QctvbTQ6A&oh=00_AfW62ru7IBV0klkr0GMp2hQ-Zu5WWg9BlYjFEwX1drma6A&oe=68D23F98" alt=" " />
+          ฟาร์มเห็ด119
+        </a>
+      </div>
+      <div class="shop">
+        <a href="SK3.html">
+          <img src="https://scontent.fphs1-1.fna.fbcdn.net/v/t1.6435-9/70344216_2361706463949428_3672516944424075264_n.jpg?_nc_cat=107&cb=99be929b-7bdcbe47&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=r4q5u8jTD7wQ7kNvwEZnsNi&_nc_oc=AdmU2b_nBsQAO0FEKMbVWMAPeqMVV2c24XDzPGyw2i9h97V7twKnx3zGmXqrkTvXRrI&_nc_zt=23&_nc_ht=scontent.fphs1-1.fna&_nc_gid=pjt9Q7rXn-TVj5imq6NVbw&oh=00_AfXH7t5uVpVgDnG-d5ZfRrYaGUbvGk2iWk5d3LHT2zWA8w&oe=68D244F3" />
+      ครัวบ้านทุ่ง บึงสามัคคี 
+        </a>
+      </div>
+      <div class="shop">
+        <a href="SK4.html">
+          <img src="https://img.restaurantguru.com/r400-dishes-%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3-%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%A5%E0%B8%A1-%E0%B8%AD-%E0%B8%9A%E0%B8%B6%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%84%E0%B8%B5-%E0%B8%88-%E0%B8%81%E0%B8%B3%E0%B9%81%E0%B8%9E%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3.jpg" />
+           ร้านอาหาร ระเบียงลม
+        </a>
+      </div>
+    </div>
+
+    <a href="home.html" class="button">← กลับหน้าหลัก</a>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>อำเภอคลองขลุง</title>
+  <style>
+    body, html {
+      margin: 0; padding: 0; height: 100%;
+      font-family: "TH Sarabun New", sans-serif;
+      background-color: #003300;
+      color: white;
+    }
+    .background-blur {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background-image: url('http://www.huexonline.com/uploads/medias/image/009_SukhothaiKingdom/05_KamphaengPhet/93_ChangRaobTemple/ChangRaob_03.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: blur(5px);
+      opacity: 0.6;
+      z-index: -1;
+      transform: scale(1.05);
+    }
+    .container {
+      max-width: 900px;
+      margin: 80px auto;
+      background-color: rgba(0, 51, 0, 0.7);
+      padding: 30px;
+      border-radius: 15px;
+    }
+    .top-section {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .history {
+      flex: 1 1 45%;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+    .district-img {
+      flex: 1 1 50%;
+    }
+    .district-img img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 15px #004400;
+    }
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #aaffaa;
+      padding-bottom: 8px;
+    }
+    /* แก้เป็น grid 4 คอลัมน์ ไม่เลื่อน */
+    .shop-list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .shop {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      text-align: center;
+      padding: 15px;
+      box-shadow: 0 0 10px #00cc00;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .shop:hover {
+      background-color: rgba(170, 255, 170, 0.2);
+    }
+    .shop img {
+      width: 100%;
+      max-height: 130px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+    .shop a {
+      display: block;
+      color: #aaffaa;
+      font-size: 18px;
+      text-decoration: none;
+    }
+    .shop a:hover {
+      text-decoration: underline;
+    }
+    a.button {
+      display: block;
+      width: max-content;
+      margin: 40px auto 0 auto;
+      padding: 12px 30px;
+      background-color: #007700;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 22px;
+      box-shadow: 0 0 10px #004400;
+      transition: background-color 0.3s;
+      text-align: center;
+    }
+    a.button:hover {
+      background-color: #005500;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="background-blur"></div>
+
+  <div class="container">
+    <h1>อำเภอคลองลาน</h1>
+    <div class="top-section">
+      <div class="history">
+        <p>
+          พื้นที่ของคลองลานเป็นทรัพยากรธรรมชาติที่สำคัญเป็นอย่างยิ่งในด้านเศรษฐกิจ เป็นต้นกำเนิดของแหล่งน้ำและลำคลองหลายสาย ต่อมาได้กลายเป็นป่าสัมปทาน มีการให้ตักน้ำมัน ยางและทำไม้ ทำให้พื้นที่ที่อุดมสมบูรณ์ไปด้วยป่าไม้กลายเป็นป่าโปร่ง 
+
+ต่อมาเมื่อวันที่ 31 พฤษภาคม พ.ศ. 2520 ได้มีประกาศกระทรวงมหาดไทยให้แยกตำบลคลองลาน  ออกจากการปกครองของอำเภอเมืองกำแพงเพชร รวมตั้งเป็น อำเภอคลองลาน เมื่อวันที่ 20 มีนาคม 2529 มีพระราชกฤษฎีกาฯ ยกฐานะขึ้นเป็น อำเภอคลองลาน จนถึงปัจจุบัน
+        </p>
+      </div>
+      <div class="district-img">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Amphoe_6203.svg/500px-Amphoe_6203.svg.png" alt="อำเภอคลองลาน" />
+      </div>
+    </div>
+
+    <h2>ร้านค้าแนะนำ</h2>
+    <div class="shop-list">
+      <div class="shop">
+        <a href="kl1.html">
+          <img src="https://img.wongnai.com/p/1920x0/2017/08/13/9fc5980d76ae46b1a182320b66286a6d.jpg" alt=" ส้มตำเจ๊เล็ก " />
+          ส้มตำเจ๊เล็ก 
+        </a>
+      </div>
+      <div class="shop">
+        <a href="kl2.html">
+          <img src="https://scontent.fbkk14-1.fna.fbcdn.net/v/t39.30808-6/494407321_665814622876071_9067747738158512693_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=faoYAJMVh14Q7kNvwFPqNpf&_nc_oc=AdlgQcqPsemRyBxbAjOwKI5n3zpvDctj9Ufi7kJhYs36YjPw897nD5GWKwKL950BYJc&_nc_zt=23&_nc_ht=scontent.fbkk14-1.fna&_nc_gid=XfOGjYrIP7jRc2PPockEuQ&oh=00_AfbVH3Wp4dnt9WTKbmyWIY6OfFmj_OcmTZWVFAPd2fR9cA&oe=68C7F675" alt="ITSAYA CAFE " />
+          ITSAYA CAFE 
+        </a>
+      </div>
+      <div class="shop">
+        <a href="kl3.html">
+          <img src="https://img.wongnai.com/p/1920x0/2021/11/12/0550ce1155384672bdd16c6cd23a9088.jpg" alt="ร้านข้าวต้มมอเตอร์ไซต์" />
+         ร้านข้าวต้มมอเตอร์ไซต์
+        </a>
+      </div>
+      <div class="shop">
+        <a href="kl4.html">
+          <img src="https://scontent.fbkk10-1.fna.fbcdn.net/v/t39.30808-1/309402577_567264972069317_2938665015831892826_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=PF61u7DEvecQ7kNvwFMluNP&_nc_oc=AdnyA4F8oKxKegOA7obqhDPV7TpWK6BcOUPnObPos9yH7hchHqcRiF5d65WZfqPDpSI&_nc_zt=24&_nc_ht=scontent.fbkk10-1.fna&_nc_gid=qHWLp8TWaa3dNLuE18GQYA&oh=00_Afbg_QoddFkJXtB-PGAfThwVZ7CFguXZKQYGzD144RTagg&oe=68C815E0" alt=" ญาญ่านวดแผนไทย " />
+           ญาญ่านวดแผนไทย 
+        </a>
+      </div>
+    </div>
+
+    <a href="home.html" class="button">← กลับหน้าหลัก</a>
+  </div>
+
+</body>
+</html>
